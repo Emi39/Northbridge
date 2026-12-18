@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Web Studio",
+  "description": "Fast, conversion-focused websites and custom web applications for ambitious small businesses and startups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
